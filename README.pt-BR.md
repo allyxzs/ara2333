@@ -14,7 +14,9 @@ Desenhe uma viagem da rua à plataforma com área de espera.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2333/actions).
 
